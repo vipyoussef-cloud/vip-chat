@@ -1,0 +1,18 @@
+/* VIP Chat look, modeled on the user's own AyuGram (Android, light) screenshots.
+   Colors sampled from those screenshots. Plain CSS overrides, upstream files unchanged. */
+:root, html, body {
+  --primary-color: #4b7df8 !important;
+  --primary-color-rgb: 75, 125, 248 !important;
+  --link-color: #4b7df8 !important;
+  --message-out-background-color: #dde7ff !important;
+  --message-out-background-color-rgb: 221, 231, 255 !important;
+  --font-regular: sans-serif !important;
+  --chat-input-border-radius: 28px;
+  --main-column-border-radius: 24px;
+}
+html, body, button, input, textarea, [contenteditable] { font-family: sans-serif !important; }
+/* settings / left panel: grouped rounded white cards on light grey */
+.sidebar-left-section { border-radius: 24px !important; }
+.chat-input-main, .chat-input-wrapper { border-radius: 28px; }
+/* unread badges: blue pill */
+.dialog-subtitle-badge.badge-unread, .badge.badge-primary { background-color: #4b7df8 !important; }
