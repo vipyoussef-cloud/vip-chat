@@ -1,0 +1,45 @@
+/* VIP Chat toon look: playful, rounded, bold outlines. Plain CSS overrides; upstream files unchanged.
+   Font: Nunito (SIL OFL 1.1, see assets/fonts-vip/OFL.txt). */
+@font-face { font-family: 'VIPNunito'; src: url('/fonts-vip/Nunito.ttf') format('truetype'); font-weight: 200 1000; font-style: normal; }
+:root, html, body {
+  --toon-ink: #2a1f4d;
+  --toon-violet: #7c4dff;
+  --toon-pink: #ff5fa2;
+  --toon-yellow: #ffd23f;
+  --toon-mint: #3ddcb0;
+  --toon-bg: #fff4d6;
+  --primary-color: #7c4dff !important;
+  --primary-color-rgb: 124, 77, 255 !important;
+  --link-color: #6a3df0 !important;
+  --message-out-background-color: #ffd23f !important;
+  --message-out-background-color-rgb: 255, 210, 63 !important;
+  --font-regular: 'VIPNunito', ui-rounded, sans-serif !important;
+  --chat-input-border-radius: 26px;
+  --main-column-border-radius: 28px;
+}
+html, body, button, input, textarea, [contenteditable] { font-family: 'VIPNunito', ui-rounded, sans-serif !important; }
+b, strong, h1, h2, h3, .peer-title, .dialog-title { font-weight: 800; }
+
+/* login screen: chunky white card with ink outline and hard shadow, violet/pink backdrop */
+[class*="_Layer_"] canvas { filter: hue-rotate(165deg) saturate(1.25); }
+[class*="_card_"] {
+  border: 3px solid var(--toon-ink) !important;
+  border-radius: 30px !important;
+  box-shadow: 7px 7px 0 var(--toon-ink) !important;
+  background: #fffdf6 !important;
+}
+[class*="_qrContainer_"] { border: 3px solid var(--toon-ink); border-radius: 22px; background: #fff !important; }
+[class*="_qrDescriptionMarker_"] { background: var(--toon-yellow) !important; color: var(--toon-ink) !important; border: 2px solid var(--toon-ink); font-weight: 900; }
+.btn-primary { border-radius: 18px !important; font-weight: 800 !important; }
+.btn-primary:not(.btn-primary-transparent):not(.btn-secondary) {
+  border: 2.5px solid var(--toon-ink); box-shadow: 3px 3px 0 var(--toon-ink); background: var(--toon-violet) !important; color: #fff;
+}
+.btn-primary-transparent { color: var(--toon-violet) !important; font-weight: 800 !important; letter-spacing: .02em; }
+[class*="_themeButton_"] { border: 2.5px solid var(--toon-ink) !important; background: var(--toon-yellow) !important; color: var(--toon-ink) !important; }
+
+/* chat UI (not verified without a logged-in screen) */
+.sidebar-left-section { border-radius: 26px !important; border: 2.5px solid var(--toon-ink); box-shadow: 4px 4px 0 var(--toon-ink); }
+.chat-input-main, .chat-input-wrapper { border-radius: 26px; }
+.bubble .bubble-content { box-shadow: 0 3px 0 rgba(42, 31, 77, .35); }
+.avatar { border-radius: 36% !important; }
+.dialog-subtitle-badge.badge-unread, .badge.badge-primary { background-color: var(--toon-pink) !important; color: #fff !important; border: 2px solid var(--toon-ink); font-weight: 900; }
